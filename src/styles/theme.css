@@ -1,0 +1,24 @@
+:root {
+  /* Color tokens — Modern teal and cream theme */
+  --color-primary: #1e3a42;
+  --color-secondary: #e8f1f5;
+  --color-accent: #2c5f6f;
+  --color-background: #fafaf9;
+  --color-text: #1f2937;
+  --color-text-muted: #6b7280;
+  --color-border: #cbd5d8;
+
+  /* Layout tokens */
+  --container-width: 72rem;
+  --container-padding: 1.5rem;
+
+  /* Font tokens */
+  --font-primary: "Gopher";
+  --font-primary-fallback:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono-fallback:
+    ui-monospace, SFMono-Regular, "Segoe UI Mono", monospace;
+
+  --font-sans: var(--font-primary), var(--font-primary-fallback);
+  --font-serif: "Gopher", "Georgia", serif;
+}

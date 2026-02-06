@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dr. Maya Reynolds Therapy Website
+
+Internship project for Grow My Therapy, building a production-ready therapy website using Next.js, TypeScript, and Tailwind CSS.
+
+## Project Overview
+
+This project demonstrates:
+
+- **Part 1**: Pixel-accurate UI cloning of the Lilac Squarespace template
+- **Part 2**: Complete redesign with custom theme, SEO-optimized copy based on Dr. Maya Reynolds' profile, and professional color palette
+- **Part 3**: Custom "Our Office" section showcasing in-person and telehealth services
+
+## Tech Stack
+
+- **Next.js 16** (App Router)
+- **TypeScript**
+- **Tailwind CSS**
+- **Inter + Source Serif 4** (Google Fonts)
+- **ESLint** for code quality
+
+## Design System
+
+### Color Palette
+
+- **Primary**: `#1f3a2e` (Deep evergreen — calm, grounded)
+- **Secondary**: `#ede6da` (Warm sand — soft backgrounds)
+- **Accent**: `#c27b63` (Muted clay — gentle contrast)
+- **Background**: `#f9f6f1` (Off-white)
+- **Text**: `#2f3b2f` (Dark green)
+- **Text Muted**: `#6b6156` (Warm gray)
+
+### Typography
+
+- **Headings**: Source Serif 4 (serif)
+- **Body**: Inter (sans-serif)
 
 ## Getting Started
 
-First, run the development server:
+First, install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Linting
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run lint
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+├── app/
+│   ├── layout.tsx       # Root layout with header/footer
+│   ├── page.tsx         # Homepage with all sections
+│   └── globals.css      # Global styles + Tailwind imports
+├── styles/
+│   └── theme.css        # Design tokens (colors, fonts, spacing)
+└── components/          # (Future: reusable components)
+```
 
-## Deploy on Vercel
+## Key Sections
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Hero** — "You don't have to face this alone"
+2. **Intro** — Anxiety, trauma, and burnout focus
+3. **Specialties** — Anxiety & Panic, Trauma & EMDR, Burnout & Stress
+4. **Support** — "You're not alone in what you're feeling"
+5. **About** — Dr. Maya Reynolds introduction
+6. **Our Office** (Custom Section) — In-person Santa Monica office + telehealth
+7. **FAQs** — Common questions
+8. **Professional Background** — Education, Licensure, Approach
+9. **CTA** — Schedule consultation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## SEO Optimization
+
+All copy is optimized for:
+
+- **Location**: Santa Monica, California
+- **Specialties**: Anxiety therapy, trauma therapy, EMDR, burnout counseling
+- **Target Audience**: High-achieving adults in Los Angeles County
+
+## Notes
+
+- Layout preserves the Lilac template structure while redesigning colors, fonts, and copy
+- All content is derived from Dr. Maya Reynolds' fictional profile
+- Responsive design (mobile-first approach)
+- Image placeholders use background colors matching the design system
